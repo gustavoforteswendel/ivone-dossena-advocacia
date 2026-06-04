@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Gustavo/.claude/projects/h--Ivone-Dossena-Advocacia-e-Consultoria/memory/**)",
+      "Bash(Get-ChildItem \"h:\\\\Ivone Dossena Advocacia e Consultoria\" -Recurse -Filter \"*.svg\")",
+      "Bash(Select-Object FullName, Length)"
+    ]
+  }
+}
